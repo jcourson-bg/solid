@@ -755,7 +755,17 @@ const [ref, setRef] = createSignal(null, { pureWrite: true });
 
 ## Further Reading
 
-These RFCs in `documentation/solid-2.0/` go deeper on each topic:
+### Concept Guides (start here for intuition)
+
+Narrative guides that build mental models with analogies and progressive examples:
+
+- [How Reactivity Works Now](guides/01-how-reactivity-works-now.md) — the "mailbox" model for batching
+- [Thinking in Split Effects](guides/02-thinking-in-split-effects.md) — the "restaurant kitchen" model for compute/apply
+- [Async Without createResource](guides/03-async-without-create-resource.md) — the paradigm shift, `Loading` vs `isPending`
+- [Stores and the Draft-First Model](guides/04-stores-and-drafts.md) — the "scratch copy" model for store updates
+- [The Action Pattern](guides/05-the-action-pattern.md) — optimistic writes, server calls, and refresh
+
+### RFCs (detailed design specs)
 
 - [01 — Reactivity, batching, and effects](01-reactivity-batching-effects.md)
 - [02 — Signals, derived primitives, and ownership](02-signals-derived-ownership.md)
