@@ -19,6 +19,9 @@ Store updates now feel like editing a regular JavaScript object. Learn the "scra
 ### [5. The Action Pattern](05-the-action-pattern.md)
 Mutations follow a three-step recipe: optimistic write, server call, refresh. Learn how `action()`, `createOptimistic`, and `refresh()` work together to build snappy UIs.
 
+### [6. Internals Worth Knowing](06-internals-worth-knowing.md)
+18 things you'd only learn by reading the source code — but that change how you think about your Solid code. Covers the O(1) subscription system, the STALE/PENDING state machine, how stores lazily create signals, why `<Match>` is a no-op, how transitions are software transactional memory, and more.
+
 ## Also available
 
 - **[LEARNING_GUIDE.md](../LEARNING_GUIDE.md)** — Comprehensive reference with side-by-side v1→v2 code for every change

@@ -764,6 +764,7 @@ Narrative guides that build mental models with analogies and progressive example
 - [Async Without createResource](guides/03-async-without-create-resource.md) — the paradigm shift, `Loading` vs `isPending`
 - [Stores and the Draft-First Model](guides/04-stores-and-drafts.md) — the "scratch copy" model for store updates
 - [The Action Pattern](guides/05-the-action-pattern.md) — optimistic writes, server calls, and refresh
+- [Internals Worth Knowing](guides/06-internals-worth-knowing.md) — 18 things from the source code that change how you think about Solid
 
 ### RFCs (detailed design specs)
 
